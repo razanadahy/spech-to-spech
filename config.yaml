@@ -1,0 +1,17 @@
+# Configuration du coach vocal
+
+target_language: "fr"        # langue à pratiquer (fr, en, es, etc.)
+explanation_language: "fr"   # langue des corrections/explications
+persona: "Un serveur sympathique dans un café parisien"
+scenario: "L'utilisateur entre et veut commander un café et discuter."
+llm_model: "qwen2.5:3b"      # modèle Ollama à utiliser
+stt_model: "base"            # tiny | base | small (faster-whisper)
+max_reply_sentences: 2       # bride la longueur des réponses
+correction_mode: "end"       # "end" (fin de session) ou "each" (chaque tour)
+barge_in: true               # permettre d'interrompre l'assistant
+
+# Paramètres avancés
+silence_threshold: 500       # seuil de volume pour détecter la parole
+silence_duration_s: 1.5      # durée de silence pour considérer la fin du tour
+audio_input_device: null     # device audio (null = auto-détection du premier micro)
+ollama_url: "http://localhost:11434"

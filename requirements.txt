@@ -1,0 +1,20 @@
+# STT (Speech-to-Text)
+# Note: faster-whisper nécessite compilation sur Windows (Build Tools requis)
+#faster-whisper==1.0.3
+# Alternative si pas de Build Tools: openai-whisper>=20231117 (plus lent)
+openai-whisper>=20231117
+# LLM (via Ollama API)
+requests>=2.31.0
+
+# TTS (Text-to-Speech)
+piper-tts>=1.2.0
+
+# Audio I/O
+sounddevice>=0.4.6
+numpy>=1.24.0
+
+# Configuration
+pyyaml>=6.0
+
+# Utilities
+python-dotenv>=1.0.0
